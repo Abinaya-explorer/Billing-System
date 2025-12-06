@@ -1,0 +1,233 @@
+[
+  {
+    "id": "p1",
+    "name": "Basmati Rice",
+    "categoryId": "rice-grains",
+    "price": 145.00,
+    "image": "images/products/basmati-rice.jpg",
+    "description": "Premium quality basmati rice, long grain and aromatic - 1kg pack",
+    "stock": 50,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p2",
+    "name": "Raw Rice",
+    "categoryId": "rice-grains",
+    "price": 55.00,
+    "image": "images/products/raw-rice.jpg",
+    "description": "High quality raw rice for daily cooking - 1kg pack",
+    "stock": 100,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p3",
+    "name": "Aashirvaad Wheat Flour",
+    "categoryId": "rice-grains",
+    "price": 42.00,
+    "image": "images/products/wheat-flour.jpg",
+    "description": "Aashirvaad Whole Wheat Flour (atta) - 1kg pack",
+    "stock": 75,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p4",
+    "name": "Iodized Salt",
+    "categoryId": "salt-sugar",
+    "price": 18.00,
+    "image": "images/products/salt.jpg",
+    "description": "Pure iodized salt for healthy cooking - 1kg pack",
+    "stock": 200,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p5",
+    "name": "Rock Salt",
+    "categoryId": "salt-sugar",
+    "price": 35.00,
+    "image": "images/products/rock-salt.jpg",
+    "description": "Natural rock salt (sendha namak) - 500g pack",
+    "stock": 50,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p6",
+    "name": "Sugar",
+    "categoryId": "salt-sugar",
+    "price": 48.00,
+    "image": "images/products/sugar.jpg",
+    "description": "Pure white crystal sugar - 1kg pack",
+    "stock": 150,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p7",
+    "name": "Black Pepper",
+    "categoryId": "spices-powders",
+    "price": 320.00,
+    "image": "images/products/black-pepper.jpg",
+    "description": "Whole black pepper corns - 100g pack",
+    "stock": 60,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p8",
+    "name": "Turmeric Powder",
+    "categoryId": "spices-powders",
+    "price": 180.00,
+    "image": "images/products/turmeric-powder.jpg",
+    "description": "Pure turmeric powder (haldi) - 200g pack",
+    "stock": 80,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p9",
+    "name": "Chilli Powder",
+    "categoryId": "spices-powders",
+    "price": 150.00,
+    "image": "images/products/chilli-powder.jpg",
+    "description": "Spicy red chilli powder (lal mirch) - 200g pack",
+    "stock": 70,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p10",
+    "name": "Garam Masala",
+    "categoryId": "masalas",
+    "price": 95.00,
+    "image": "images/products/garam-masala.jpg",
+    "description": "Aromatic garam masala blend - 100g pack",
+    "stock": 55,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p11",
+    "name": "Sambar Powder",
+    "categoryId": "masalas",
+    "price": 85.00,
+    "image": "images/products/sambar-powder.jpg",
+    "description": "Traditional sambar masala - 200g pack",
+    "stock": 65,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p12",
+    "name": "Toor Dal",
+    "categoryId": "pulses-dal",
+    "price": 140.00,
+    "image": "images/products/toor-dal.jpg",
+    "description": "Premium toor dal (arhar dal) - 1kg pack",
+    "stock": 90,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p13",
+    "name": "Urad Dal",
+    "categoryId": "pulses-dal",
+    "price": 160.00,
+    "image": "images/products/urad-dal.jpg",
+    "description": "Whole urad dal (black gram) - 1kg pack",
+    "stock": 75,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p14",
+    "name": "Sunflower Oil",
+    "categoryId": "oils-ghee",
+    "price": 165.00,
+    "image": "images/products/sunflower-oil.jpg",
+    "description": "Pure sunflower cooking oil - 1 liter",
+    "stock": 100,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p15",
+    "name": "Coconut Oil",
+    "categoryId": "oils-ghee",
+    "price": 185.00,
+    "image": "images/products/coconut-oil.jpg",
+    "description": "Virgin coconut oil - 500ml",
+    "stock": 60,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p16",
+    "name": "Baking Soda",
+    "categoryId": "essentials-addons",
+    "price": 22.00,
+    "image": "images/products/baking-soda.jpg",
+    "description": "Pure baking soda - 200g pack",
+    "stock": 120,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p17",
+    "name": "Vinegar",
+    "categoryId": "essentials-addons",
+    "price": 35.00,
+    "image": "images/products/vinegar.jpg",
+    "description": "White vinegar - 500ml",
+    "stock": 80,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p18",
+    "name": "Noodles Masala",
+    "categoryId": "instant-cooking",
+    "price": 25.00,
+    "image": "images/products/noodles-masala.jpg",
+    "description": "Instant noodles masala mix - 50g pack",
+    "stock": 150,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p19",
+    "name": "Ginger-Garlic Paste",
+    "categoryId": "pickles-pastes",
+    "price": 55.00,
+    "image": "images/products/ginger-garlic-paste.jpg",
+    "description": "Fresh ginger-garlic paste - 200g jar",
+    "stock": 70,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p20",
+    "name": "Cashews",
+    "categoryId": "dry-fruits-nuts",
+    "price": 850.00,
+    "image": "images/products/cashews.jpg",
+    "description": "Premium whole cashews (kaju) - 250g pack",
+    "stock": 40,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p21",
+    "name": "Almonds",
+    "categoryId": "dry-fruits-nuts",
+    "price": 780.00,
+    "image": "images/products/almonds.jpg",
+    "description": "Premium whole almonds (badam) - 250g pack",
+    "stock": 45,
+    "inStock": true,
+    "featured": true
+  }
+]

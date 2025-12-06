@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - GroceryShopping</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>GroceryShopping</h1>
+                    <p class="tagline">From spices to staples – everything you need to cook!</p>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="cart.html" class="nav-link active">Cart (<span id="cart-count">0</span>)</a>
+                    <a href="admin-login.html" class="nav-link">Admin</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container">
+            <h1 class="page-title">Shopping Cart</h1>
+            
+            <div class="cart-wrapper">
+                <div class="cart-items">
+                    <div id="cart-items-list">
+                        <!-- Cart items will be loaded here -->
+                    </div>
+                    <div id="empty-cart" class="empty-cart" style="display: none;">
+                        <p>Your cart is empty.</p>
+                        <a href="index.html" class="btn btn-primary">Continue Shopping</a>
+                    </div>
+                </div>
+                
+                <div class="cart-summary">
+                    <h2>Order Summary</h2>
+                    <div class="summary-content">
+                        <div class="summary-row">
+                            <span class="summary-label">Subtotal:</span>
+                            <span class="summary-value" id="subtotal">₹0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Tax (5%):</span>
+                            <span class="summary-value" id="tax">₹0.00</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span class="summary-label">Total Amount:</span>
+                            <span class="summary-value" id="total">₹0.00</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Payment Method Selection -->
+                    <div class="payment-method-section">
+                        <h3>Payment Method</h3>
+                        <div class="payment-options">
+                            <label class="payment-option">
+                                <input type="radio" name="payment-method" value="cod" checked>
+                                <span>Cash on Delivery (COD)</span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment-method" value="online">
+                                <span>Online Payment</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Change Calculator (for COD) -->
+                    <div class="change-calculator" id="change-calculator">
+                        <h3>Change Calculator</h3>
+                        <div class="calculator-input">
+                            <label for="amount-paid">Amount Paid:</label>
+                            <input type="number" id="amount-paid" placeholder="Enter amount" step="0.01" min="0">
+                        </div>
+                        <div class="calculator-result">
+                            <div class="summary-row">
+                                <span class="summary-label">Change:</span>
+                                <span class="summary-value change-amount" id="change-amount">₹0.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="cart-actions">
+                        <button id="proceed-checkout-btn" class="btn btn-primary btn-block">Place Order</button>
+                        <button id="export-bill-btn" class="btn btn-secondary btn-block">Export Bill as PDF</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 GroceryShopping. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
+
+

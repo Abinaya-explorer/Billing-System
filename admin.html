@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - GroceryShopping</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Admin Header -->
+    <header class="admin-header">
+        <div class="container">
+            <div class="admin-nav">
+                <h1>Admin Panel</h1>
+                <div class="admin-actions">
+                    <a href="index.html" class="btn btn-secondary">View Site</a>
+                    <button id="admin-logout-btn" class="btn btn-secondary">Logout</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Admin Dashboard -->
+    <div class="admin-container">
+        <div class="admin-sidebar">
+            <nav class="admin-menu">
+                <a href="#dashboard" class="admin-menu-item active" data-section="dashboard">Dashboard</a>
+                <a href="#categories" class="admin-menu-item" data-section="categories">Manage Categories</a>
+                <a href="#products" class="admin-menu-item" data-section="products">Manage Products</a>
+                <a href="#orders" class="admin-menu-item" data-section="orders">Orders</a>
+                <a href="#reports" class="admin-menu-item" data-section="reports">Sales Reports</a>
+            </nav>
+        </div>
+
+        <div class="admin-content">
+            <!-- Dashboard Section -->
+            <section id="dashboard-section" class="admin-section active">
+                <h2>Dashboard</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3 id="total-products">0</h3>
+                        <p>Total Products</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="total-categories">0</h3>
+                        <p>Total Categories</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="total-orders">0</h3>
+                        <p>Total Orders</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="total-revenue">₹0</h3>
+                        <p>Total Revenue</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Categories Section -->
+            <section id="categories-section" class="admin-section">
+                <h2>Manage Categories</h2>
+                <button id="add-category-btn" class="btn btn-primary">Add New Category</button>
+                <div id="categories-list" class="admin-list">
+                    <!-- Categories will be loaded here -->
+                </div>
+            </section>
+
+            <!-- Products Section -->
+            <section id="products-section" class="admin-section">
+                <h2>Manage Products</h2>
+                <button id="add-product-btn" class="btn btn-primary">Add New Product</button>
+                <div id="products-list" class="admin-list">
+                    <!-- Products will be loaded here -->
+                </div>
+            </section>
+
+            <!-- Orders Section -->
+            <section id="orders-section" class="admin-section">
+                <h2>Orders Management</h2>
+                <div id="orders-list" class="admin-list">
+                    <!-- Orders will be loaded here -->
+                </div>
+            </section>
+
+            <!-- Reports Section -->
+            <section id="reports-section" class="admin-section">
+                <h2>Sales Reports</h2>
+                <div class="report-controls">
+                    <select id="report-month">
+                        <option value="">Select Month</option>
+                    </select>
+                    <button id="generate-report-btn" class="btn btn-primary">Generate Report</button>
+                    <button id="export-report-btn" class="btn btn-secondary">Export Report</button>
+                </div>
+                <div id="report-content">
+                    <!-- Report will be displayed here -->
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Category Modal -->
+    <div id="category-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="category-modal-title">Add Category</h2>
+            <form id="category-form">
+                <input type="hidden" id="category-id">
+                <input type="text" id="category-name" placeholder="Category Name" required>
+                <textarea id="category-description" placeholder="Description"></textarea>
+                <label>Category Icon (Image URL or Base64):</label>
+                <input type="text" id="category-icon" placeholder="Image URL or upload">
+                <input type="file" id="category-icon-file" accept="image/*">
+                <button type="submit" class="btn btn-primary">Save Category</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="product-modal-title">Add Product</h2>
+            <form id="product-form">
+                <input type="hidden" id="product-id">
+                <input type="text" id="product-name" placeholder="Product Name" required>
+                <select id="product-category" required>
+                    <option value="">Select Category</option>
+                </select>
+                <input type="number" id="product-price" placeholder="Price (₹)" step="0.01" required>
+                <textarea id="product-description" placeholder="Description"></textarea>
+                <input type="number" id="product-stock" placeholder="Stock Quantity" required>
+                <label>Product Image (URL or Base64):</label>
+                <input type="text" id="product-image" placeholder="Image URL or upload">
+                <input type="file" id="product-image-file" accept="image/*">
+                <label>
+                    <input type="checkbox" id="product-featured"> Featured Product
+                </label>
+                <button type="submit" class="btn btn-primary">Save Product</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+    <script src="js/reports.js"></script>
+</body>
+</html>
+
+
+

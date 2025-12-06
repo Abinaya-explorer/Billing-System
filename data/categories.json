@@ -1,0 +1,62 @@
+[
+  {
+    "id": "rice-grains",
+    "name": "Rice & Grains",
+    "icon": "images/categories/rice-grains.jpg",
+    "description": "Raw rice, basmati rice, wheat flour and more"
+  },
+  {
+    "id": "salt-sugar",
+    "name": "Salt & Sugar",
+    "icon": "images/categories/salt-sugar.jpg",
+    "description": "Iodized salt, rock salt, sugar"
+  },
+  {
+    "id": "spices-powders",
+    "name": "Spices & Powders",
+    "icon": "images/categories/spices-powders.jpg",
+    "description": "Pepper, turmeric, chilli powder"
+  },
+  {
+    "id": "masalas",
+    "name": "Masalas",
+    "icon": "images/categories/masalas.jpg",
+    "description": "Garam masala, sambar powder"
+  },
+  {
+    "id": "pulses-dal",
+    "name": "Pulses & Dal",
+    "icon": "images/categories/pulses-dal.jpg",
+    "description": "Toor dal, urad dal"
+  },
+  {
+    "id": "oils-ghee",
+    "name": "Oils & Ghee",
+    "icon": "images/categories/oils-ghee.jpg",
+    "description": "Sunflower oil, coconut oil"
+  },
+  {
+    "id": "essentials-addons",
+    "name": "Essentials & Add-ons",
+    "icon": "images/categories/essentials-addons.jpg",
+    "description": "Baking soda, vinegar"
+  },
+  {
+    "id": "instant-cooking",
+    "name": "Instant Cooking Items",
+    "icon": "images/categories/instant-cooking.jpg",
+    "description": "Noodles masala"
+  },
+  {
+    "id": "pickles-pastes",
+    "name": "Pickles & Pastes",
+    "icon": "images/categories/pickles-pastes.jpg",
+    "description": "Ginger-garlic paste"
+  },
+  {
+    "id": "dry-fruits-nuts",
+    "name": "Dry Fruits & Nuts",
+    "icon": "images/categories/dry-fruits-nuts.jpg",
+    "description": "Cashews, almonds"
+  }
+]
